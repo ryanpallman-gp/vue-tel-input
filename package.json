@@ -13,6 +13,7 @@
     "dev": "vuepress dev docs",
     "build": "cp .browserslistrc.legacy .browserslistrc && vue-cli-service build --target lib src/index.js --dest dist",
     "build:modern": "cp .browserslistrc.modern .browserslistrc && MODERN=true vue-cli-service build --target lib src/index.js --dest dist-modern",
+    "build:nopolyfill": "cp .browserslistrc.modern .browserslistrc && NO_POLYFILL=true vue-cli-service build --target lib src/index.js --dest dist-no-polyfill",
     "docs:dev": "vuepress dev docs",
     "docs:build": "vuepress build docs",
     "test:unit": "vue-cli-service test:unit",
